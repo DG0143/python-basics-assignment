@@ -1,0 +1,22 @@
+Task 1: Variables and Data Types
+name = "Alice"         
+age = 25                
+height = 1.68          
+is_student = True 
+
+
+print(name, age, height, is_student)
+
+Task 2: String Formatting
+print(f"Name: {name} | Age: {age} | Height: {height} | Student: {is_student}")
+
+Task 3: Arithmetic Operations
+age_in_months = age * 12
+age_in_days = age * 365
+remainder_by_7 = age % 7
+age_squared = age ** 2
+
+print("Age in months:", age_in_months)
+print("Age in days:", age_in_days)
+print("Remainder when age divided by 7:", remainder_by_7)
+print("Age squared:", age_squared)
